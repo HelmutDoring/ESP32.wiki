@@ -1,0 +1,1 @@
+Please avoid placing copyrighted material into this Wiki!
